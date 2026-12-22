@@ -1,24 +1,42 @@
-![Satish Morya • Data analytics and machine learning • Jaipur, India](https://raw.githubusercontent.com/SatisMorya/SatisMorya/main/profile.svg)
+![Satish Morya · Data Analytics and Machine Learning · Jaipur, India](https://raw.githubusercontent.com/SatisMorya/SatisMorya/6e101a3376185858129a5b2664e3de7a38cf99db/profile.svg)
 
-[LinkedIn](https://www.linkedin.com/in/satish-m-8ba531293/) · [Public repositories](https://github.com/SatisMorya?tab=repositories&type=public) · [Featured analysis](#where-did-global-superstore-lose-money)
+<p align="center">
+  <a href="https://www.linkedin.com/in/satish-m-8ba531293/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="#featured-analysis">Featured analysis</a> &nbsp; · &nbsp;
+  <a href="#python-projects">Python projects</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SatisMorya?tab=repositories&amp;type=public">All public repos ↗</a>
+</p>
 
-## About me
+## Hi, I'm Satish 👋
 
-I'm Satish, a B.Tech student studying Computer Science and Engineering (AI & ML) at Apex University in Jaipur. I use Python and SQL to investigate business questions, then build Power BI dashboards and small Flask apps so others can explore the results.
+I'm a B.Tech Computer Science student specializing in AI and Machine Learning at Apex University, Jaipur. I use **Python and SQL** to investigate business questions and **Power BI** to show what I find.
 
-## Where did Global Superstore lose money?
+## Featured analysis
 
-Sales grew **90.3%** between 2011 and 2014, yet **24.5% of sales lines lost money**. I analyzed 51,290 line items across 147 countries and found that tables were the only product subcategory with an overall loss.
+### [Where did Global Superstore lose money?](https://github.com/SatisMorya/Global_Superstore_Data_Analysis)
 
-I used pandas to clean the data, MySQL to compare products and regions, and DAX to define the measures for a four-page Power BI dashboard.
+[![Growth from 2011 to 2014. Sales rose 90.3% and profit rose 102.5%.](https://raw.githubusercontent.com/SatisMorya/SatisMorya/7c1d0af66ba792cbc4e2b0a0072295c57e91e791/superstore.svg)](https://github.com/SatisMorya/Global_Superstore_Data_Analysis#kpis)
 
-[Explore the analysis](https://github.com/SatisMorya/Global_Superstore_Data_Analysis#key-insights) · [See the dashboard design](https://github.com/SatisMorya/Global_Superstore_Data_Analysis#power-bi-dashboard)
+Profit grew faster than sales, yet **nearly one in four sales lines lost money**. I examined 51,290 line items across 147 countries. Tables were the only product subcategory with a net loss, totaling **$64,083**.
 
-## More projects
+I'd start by reviewing discounts and costs for tables. Across the wider catalog, I also found **184 products** with high sales and negative profit.
 
-| Project | What you can try | Tools |
-| --- | --- | --- |
-| [House Price Prediction](https://github.com/SatisMorya/House_Price_Prediction_Web) | Change the floor area or room count to see how a regression model trained on six homes responds. | Flask, pandas, scikit-learn |
-| [REST API Test Automation](https://github.com/SatisMorya/rest-api-test-automation) | Explore 14 test cases covering valid requests, invalid inputs, boundary values and response schemas. | pytest, Requests, jsonschema |
+[Read the findings →](https://github.com/SatisMorya/Global_Superstore_Data_Analysis#key-insights) &nbsp; · &nbsp; [Explore the Power BI design →](https://github.com/SatisMorya/Global_Superstore_Data_Analysis#power-bi-dashboard)
 
-**GitHub snapshot** · 5 public repositories · 3 featured projects · 22 December 2026
+## Python projects
+
+### 🏠 [House Price Prediction](https://github.com/SatisMorya/House_Price_Prediction_Web)
+
+What happens to a price estimate when you add a bedroom but keep the floor area fixed? Try it in a Flask app trained on six sample homes. The small dataset makes it easy to inspect each prediction.
+
+`Flask` `pandas` `scikit-learn` &nbsp; [Run locally →](https://github.com/SatisMorya/House_Price_Prediction_Web#run-locally)
+
+### 🧪 [REST API Test Automation](https://github.com/SatisMorya/rest-api-test-automation)
+
+I wrote 14 tests for the GoRest users API. The suite checks valid requests, invalid inputs, boundary values and response schemas across four HTTP methods.
+
+`pytest` `Requests` `jsonschema` &nbsp; [View test coverage →](https://github.com/SatisMorya/rest-api-test-automation#test-coverage)
+
+---
+
+**GitHub** &nbsp; 5 public repositories · 3 featured projects · 22 Dec 2026
