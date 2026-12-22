@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 308" width="1040" height="308">
+<title>Satish Morya | Data Analytics and Machine Learning</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081729"/><stop offset="1" stop-color="#18204b"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#42f6d0" stop-opacity="0"/><stop offset=".35" stop-color="#42f6d0"/><stop offset=".75" stop-color="#749bff"/><stop offset="1" stop-color="#d6a0ff"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#89bbfc" opacity=".24"/></pattern>
+<clipPath id="edge"><rect width="1040" height="308" rx="22"/></clipPath>
+<clipPath id="type"><rect id="reveal" x="52" y="150" width="500" height="45"/></clipPath>
+<style>@media(prefers-reduced-motion:no-preference){#reveal{animation:typing 2.2s steps(33,end) both}@keyframes typing{from{width:0px}to{width:500px}}}</style>
+</defs>
+<g clip-path="url(#edge)"><rect width="1040" height="308" fill="url(#bg)"/><rect x="565" width="480" height="308" fill="url(#grid)"/>
+<g transform="translate(118 0) scale(.89 1)" fill="none" stroke-width="1.6"><path d="M470 232 C625 240 720 -55 830 115 S975 -80 1080 -85" stroke="url(#line)" opacity="0.95"/>
+<path d="M470 235 C625 233 720 -44 830 119 S975 -73 1080 -78" stroke="url(#line)" opacity="0.9319999999999999"/>
+<path d="M470 238 C625 226 720 -33 830 123 S975 -66 1080 -71" stroke="url(#line)" opacity="0.9139999999999999"/>
+<path d="M470 241 C625 219 720 -22 830 127 S975 -59 1080 -64" stroke="url(#line)" opacity="0.8959999999999999"/>
+<path d="M470 244 C625 212 720 -11 830 131 S975 -52 1080 -57" stroke="url(#line)" opacity="0.878"/>
+<path d="M470 247 C625 205 720 0 830 135 S975 -45 1080 -50" stroke="url(#line)" opacity="0.86"/>
+<path d="M470 250 C625 198 720 11 830 139 S975 -38 1080 -43" stroke="url(#line)" opacity="0.842"/>
+<path d="M470 253 C625 191 720 22 830 143 S975 -31 1080 -36" stroke="url(#line)" opacity="0.824"/>
+<path d="M470 256 C625 184 720 33 830 147 S975 -24 1080 -29" stroke="url(#line)" opacity="0.8059999999999999"/>
+<path d="M470 259 C625 177 720 44 830 151 S975 -17 1080 -22" stroke="url(#line)" opacity="0.788"/>
+<path d="M470 262 C625 170 720 55 830 155 S975 -10 1080 -15" stroke="url(#line)" opacity="0.77"/>
+<path d="M470 265 C625 163 720 66 830 159 S975 -3 1080 -8" stroke="url(#line)" opacity="0.752"/>
+<path d="M470 268 C625 156 720 77 830 163 S975 4 1080 -1" stroke="url(#line)" opacity="0.734"/>
+<path d="M470 271 C625 149 720 88 830 167 S975 11 1080 6" stroke="url(#line)" opacity="0.716"/>
+<path d="M470 274 C625 142 720 99 830 171 S975 18 1080 13" stroke="url(#line)" opacity="0.698"/>
+<path d="M470 277 C625 135 720 110 830 175 S975 25 1080 20" stroke="url(#line)" opacity="0.6799999999999999"/>
+<path d="M470 280 C625 128 720 121 830 179 S975 32 1080 27" stroke="url(#line)" opacity="0.6619999999999999"/>
+<path d="M470 283 C625 121 720 132 830 183 S975 39 1080 34" stroke="url(#line)" opacity="0.6439999999999999"/>
+<path d="M470 286 C625 114 720 143 830 187 S975 46 1080 41" stroke="url(#line)" opacity="0.626"/>
+<path d="M470 289 C625 107 720 154 830 191 S975 53 1080 48" stroke="url(#line)" opacity="0.608"/>
+<path d="M470 292 C625 100 720 165 830 195 S975 60 1080 55" stroke="url(#line)" opacity="0.59"/>
+<path d="M470 295 C625 93 720 176 830 199 S975 67 1080 62" stroke="url(#line)" opacity="0.5720000000000001"/>
+<path d="M470 298 C625 86 720 187 830 203 S975 74 1080 69" stroke="url(#line)" opacity="0.554"/>
+<path d="M470 301 C625 79 720 198 830 207 S975 81 1080 76" stroke="url(#line)" opacity="0.536"/>
+<path d="M470 304 C625 72 720 209 830 211 S975 88 1080 83" stroke="url(#line)" opacity="0.518"/>
+<path d="M470 307 C625 65 720 220 830 215 S975 95 1080 90" stroke="url(#line)" opacity="0.5"/>
+<path d="M470 310 C625 58 720 231 830 219 S975 102 1080 97" stroke="url(#line)" opacity="0.482"/>
+<path d="M470 313 C625 51 720 242 830 223 S975 109 1080 104" stroke="url(#line)" opacity="0.46399999999999997"/>
+<path d="M470 316 C625 44 720 253 830 227 S975 116 1080 111" stroke="url(#line)" opacity="0.44599999999999995"/>
+<path d="M470 319 C625 37 720 264 830 231 S975 123 1080 118" stroke="url(#line)" opacity="0.42800000000000005"/>
+<path d="M470 322 C625 30 720 275 830 235 S975 130 1080 125" stroke="url(#line)" opacity="0.41000000000000003"/>
+<path d="M470 325 C625 23 720 286 830 239 S975 137 1080 132" stroke="url(#line)" opacity="0.392"/></g>
+<g font-family="Arial, sans-serif"><text x="52" y="55" font-size="16" letter-spacing="3" font-weight="bold" fill="#67f3d5">JAIPUR, INDIA</text>
+<text x="48" y="134" font-size="76" letter-spacing="-3" font-weight="bold" fill="#fff">Satish Morya</text>
+<text x="52" y="182" font-size="23" font-family="monospace" fill="#c6dcff" clip-path="url(#type)">Data analytics • Machine learning</text>
+<g transform="translate(60,230)"><path d="M0 6l-6 6 6 6M10 6l6 6-6 6M7 3L3 21" stroke="#70c6ff" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/><text x="31" y="20" font-size="22" font-weight="bold" fill="#70c6ff">Python</text></g><g transform="translate(207,230)"><path d="M-4 6a9 4 0 1 0 18 0a9 4 0 1 0-18 0V18a9 4 0 0 0 18 0V6M-4 12a9 4 0 0 0 18 0" stroke="#65edce" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/><text x="31" y="20" font-size="22" font-weight="bold" fill="#65edce">SQL</text></g><g transform="translate(321,230)"><path d="M-2 20v-6M5 20V8M12 20V2" stroke="#ffcd58" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/><text x="31" y="20" font-size="22" font-weight="bold" fill="#ffcd58">Power BI</text></g><g transform="translate(490,230)"><path d="M1 2h8M3 2v8l-7 11h18L7 10V2M0 15h10" stroke="#c4a8ff" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/><text x="31" y="20" font-size="22" font-weight="bold" fill="#c4a8ff">Flask</text></g></g></g></svg>
