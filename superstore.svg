@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245">
+<title>Global Superstore growth from 2011 to 2014. Sales rose 90.3 percent and profit rose 102.5 percent.</title>
+<rect width="1000" height="245" rx="24" fill="#191934"/>
+<g font-family="Arial, sans-serif" font-size="31" fill="#fff9f1">
+<text x="38" y="54" font-weight="bold">Global Superstore</text>
+<text x="957" y="54" text-anchor="end" fill="#ddc7fa" font-size="27">Growth  ·  2011–2014</text>
+<path d="M38 77H960" stroke="#424263"/>
+<text x="38" y="136">Sales</text><text x="38" y="207">Profit</text>
+<rect x="157" y="109" width="541.8" height="32" rx="6" fill="#ffbc86"/>
+<rect x="157" y="180" width="615" height="32" rx="6" fill="#9cebd7"/>
+<text x="957" y="136" text-anchor="end" fill="#ffbc86" font-weight="bold">+90.3%</text>
+<text x="957" y="207" text-anchor="end" fill="#9cebd7" font-weight="bold">+102.5%</text></g></svg>
